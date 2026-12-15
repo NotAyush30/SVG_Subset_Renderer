@@ -36,12 +36,6 @@ Colors: named (`orange`), HEX (`#FF6B6B`), and `rgb(80, 160, 255)`.
 └── README.md
 ```
 
-## Known limitations
-
-- Text uses `arial.ttf`, which is available on Windows by default. On Linux/macOS, point the font path to an installed `.ttf` file.
-- Not supported yet: `path`, `polygon`, `polyline`, `transform`, gradients, opacity, groups (`<g>`), and unit suffixes like `px`.
-- Only top-level elements are drawn (nested elements are skipped).
-
 ## Tech
 
 Python · Pillow · ElementTree
